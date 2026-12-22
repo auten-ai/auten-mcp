@@ -4,6 +4,8 @@
 
 <h1 align="center">Auten MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-auten-ai-auten-mcp-f93657f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-auten-ai-auten-mcp-f93657f4)
+
 <p align="center">
   <b>Computer use for the AI agent you already have.</b><br />
   Claude Code, Codex, Cursor, Gemini CLI or any MCP client can click, type and read the screen
